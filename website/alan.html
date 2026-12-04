@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>PERi-PERi | Grill &amp; Gather</title>
+	<style>
+		:root{--red:#a51d2d;--gold:#d8aa4b;--ink:#29251f;--muted:#716b61;--paper:#fffaf0;--line:#e6dcc9}
+		*{box-sizing:border-box}body{margin:0;background:#f1ece2;color:var(--ink);font:16px/1.55 Georgia,"Times New Roman",serif}
+		.menu{max-width:900px;margin:36px auto;background:var(--paper);border:1px solid #d8cbb1;box-shadow:0 12px 40px #33271918}
+		.stripe{height:8px;background:var(--red)}header{text-align:center;padding:38px 24px 25px}.kicker{font:700 11px Arial,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:var(--red)}
+		h1{margin:8px 0 0;color:var(--red);font-size:clamp(38px,7vw,58px);letter-spacing:.07em;line-height:1}.tagline{margin:12px 0 0;color:var(--muted);font-style:italic}.ornament{width:68px;height:2px;background:var(--gold);margin:19px auto 0}
+		.intro{margin:0 34px 30px;padding:12px 16px;border:1px solid var(--line);text-align:center;color:var(--muted);font:13px/1.65 Arial,sans-serif}
+		main{padding:0 48px 38px}.section{margin:0 0 31px}.heading{display:flex;align-items:baseline;gap:12px;border-bottom:1px solid var(--line);padding-bottom:8px;margin-bottom:15px}h2{font-size:23px;color:var(--red);letter-spacing:.04em;margin:0}.heading em{color:var(--muted);font-size:13px}
+		.item{margin:0 0 16px}.itemline{display:flex;align-items:baseline;gap:11px}h3{margin:0;font-size:17px}.dots{flex:1;border-bottom:1px dotted #c7bca8;transform:translateY(-4px)}.price{white-space:nowrap;color:var(--red);font-weight:bold}.desc{margin:4px 0 0 0;color:var(--muted);font-size:14px}.heat{font:700 10px Arial,sans-serif;color:var(--red);letter-spacing:.08em}
+		.sides{display:grid;grid-template-columns:1fr 1fr;gap:4px 24px}.side{display:flex;justify-content:space-between;gap:10px;padding:5px 0;border-bottom:1px dotted var(--line);color:var(--muted);font-size:14px}.side b{color:var(--red);white-space:nowrap}.small{font-size:12px;color:var(--muted);font-style:italic;margin-top:10px}
+		footer{border-top:1px solid var(--line);padding:19px 24px 22px;text-align:center;color:var(--muted);font:11px/1.7 Arial,sans-serif}
+		@media(max-width:600px){.menu{margin:0;border:0}.intro{margin:0 18px 24px}main{padding:0 22px 28px}.sides{grid-template-columns:1fr}}
+	</style>
+</head>
+<body>
+	<article class="menu">
+		<div class="stripe"></div>
+		<header>
+			<div class="kicker">Flame-grilled · Freshly prepared</div>
+			<h1>PERi-PERi</h1>
+			<p class="tagline">A table for good food, good company and a little fire.</p>
+			<div class="ornament"></div>
+		</header>
+		<p class="intro">Our chicken is marinated in a lively blend of chilli, citrus and herbs, then flame-grilled to order.<br><strong>Choose your heat:</strong> Lemon &amp; Herb · Mild · Medium · Hot · Extra Hot</p>
+		<main>
+			<section class="section">
+				<div class="heading"><h2>From the Grill</h2><em>Served with two sides of your choice</em></div>
+				<div class="item"><div class="itemline"><h3>1/4 Chicken</h3><span class="dots"></span><span class="price">$12.95</span></div><p class="desc">A tender quarter chicken, flame-grilled with a smoky, citrusy glaze. Choose leg or breast.</p></div>
+				<div class="item"><div class="itemline"><h3>1/2 Chicken</h3><span class="dots"></span><span class="price">$19.95</span></div><p class="desc">Half a marinated chicken, crisp at the edges and juicy within; a house favourite.</p></div>
+				<div class="item"><div class="itemline"><h3>Boneless Thighs</h3><span class="dots"></span><span class="price">$17.95</span></div><p class="desc">Six succulent chicken thighs, chargrilled and brushed with your chosen PERi-PERi sauce.</p></div>
+				<div class="item"><div class="itemline"><h3>Chicken Butterfly</h3><span class="dots"></span><span class="price">$18.95</span></div><p class="desc">A butterflied chicken breast grilled flat for an even char, served tender and full of flavour.</p></div>
+			</section>
+			<section class="section">
+				<div class="heading"><h2>House Favourites</h2><em>Generous plates, bold flavour</em></div>
+				<div class="item"><div class="itemline"><h3>PERi-PERi Chicken Burger</h3><span class="dots"></span><span class="price">$14.95</span></div><p class="desc">Grilled chicken breast, crisp lettuce, tomato and creamy herb sauce in a toasted bun. Served with fries.</p></div>
+				<div class="item"><div class="itemline"><h3>Halloumi &amp; Veggie Bowl</h3><span class="dots"></span><span class="price">$15.95</span></div><p class="desc">Golden grilled halloumi, seasonal charred vegetables, greens and warm grains with lemon dressing.</p></div>
+				<div class="item"><div class="itemline"><h3>Grilled Corn</h3><span class="dots"></span><span class="price">$5.50</span></div><p class="desc">Sweet corn, flame-kissed and finished with a gentle dusting of chilli seasoning.</p></div>
+			</section>
+			<section class="section">
+				<div class="heading"><h2>Choose Your Sides</h2><em>A little something alongside</em></div>
+				<div class="sides">
+					<div class="side"><span>Skin-on fries</span><b>$4.50</b></div><div class="side"><span>Spiced rice</span><b>$4.50</b></div>
+					<div class="side"><span>Garlic bread</span><b>$4.50</b></div><div class="side"><span>Charred broccoli</span><b>$5.00</b></div>
+					<div class="side"><span>Coleslaw</span><b>$4.50</b></div><div class="side"><span>Green side salad</span><b>$5.00</b></div>
+				</div>
+			</section>
+			<section class="section">
+				<div class="heading"><h2>A Sweet Finish</h2><em>Make room for dessert</em></div>
+				<div class="item"><div class="itemline"><h3>Warm Chocolate Brownie</h3><span class="dots"></span><span class="price">$7.50</span></div><p class="desc">Rich, fudgy chocolate brownie served warm with vanilla ice cream.</p></div>
+				<div class="item"><div class="itemline"><h3>Caramel Cheesecake</h3><span class="dots"></span><span class="price">$7.50</span></div><p class="desc">Creamy baked cheesecake with a buttery crumb and a delicate salted-caramel drizzle.</p></div>
+			</section>
+		</main>
+		<footer>Please tell our team about allergies or dietary requirements before ordering.<br>Sample menu concept; offerings and prices may vary by location.</footer>
+	</article>
+</body>
+</html>
